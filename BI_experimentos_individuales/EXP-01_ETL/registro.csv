@@ -1,0 +1,4 @@
+escenario;fecha_ejecucion;registros_origen;registros_cargados;registros_rechazados;completitud_pct;duracion_s;archivo_evidencia
+25 %;;;;;;;
+50 %;;;;;;;
+100 %;2026-10-13T18:10:37;5348;5348;0;100;14.6;evidencias/etl_log_20261013_181037.json
