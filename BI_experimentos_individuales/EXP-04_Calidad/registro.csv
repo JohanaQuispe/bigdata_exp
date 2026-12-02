@@ -1,0 +1,4 @@
+escenario;fecha;defectos_introducidos;registros_rechazados;defectos_detectados;porcentaje_deteccion;archivo_log;archivo_rechazos;captura
+E1;;0;;;;;;
+E2;;50;;;;;;
+E3;;100;;;;;;
